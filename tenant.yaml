@@ -1,0 +1,7 @@
+apiVersion: example.com/v1
+kind: TenantEnvironment
+metadata:
+  name: acme-prod
+spec:
+  namespace: acme-prod
+  cpuQuota: "100"

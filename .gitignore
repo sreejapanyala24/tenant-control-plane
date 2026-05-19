@@ -1,0 +1,17 @@
+bin/
+*.test
+coverage.out
+
+.idea/
+.vscode/
+
+.env
+
+/tmp/
+tmp/
+
+vendor/
+
+*.log
+
+.DS_Store
